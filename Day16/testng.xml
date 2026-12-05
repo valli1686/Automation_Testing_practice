@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="testng">
+<test name="Fundamentals"><classes><class name="practice.BasicTest"/><class name="practice.LifecycleTest"/><class name="practice.DefaultOrderTest"/><class name="practice.PriorityTest"/><class name="practice.DisabledTest"/><class name="practice.IgnoredClassTest"/></classes></test><test name="Browser lifecycle"><classes><class name="practice.SeleniumLifecycleTest"/></classes></test>
+</suite>
