@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="testng">
+<parameter name="username" value="demo_user"/>
+<parameter name="password" value="demo_password"/>
+<test name="Parameters and assertions"><classes><class name="practice.ParameterTest"/><class name="practice.HardAssertionTest"/><class name="practice.SoftAssertionTest"/></classes></test><test name="Method selection"><classes><class name="practice.MethodSelectionTest"/></classes></test><test name="Chrome"><classes><class name="practice.ChromeBrowserTest"/></classes></test>
+</suite>
