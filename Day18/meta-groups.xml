@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MetaSuite"><test name="MetaGroupTest"><groups><define name="quick"><include name="smoke"/><include name="sanity"/></define><run><include name="quick"/></run></groups><classes><class name="practice.GroupTest"/></classes></test></suite>
